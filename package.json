@@ -1,0 +1,22 @@
+{
+  "name": "uvic-schedule-builder",
+  "version": "0.1.0",
+  "description": "Build a UVic school schedule from a course list, loaded into an in-memory SQL database.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node index.js",
+    "web": "node src/server.js",
+    "parse-csv": "node src/parseCsv.js",
+    "scrape": "node src/scrape.js",
+    "enrich": "node src/enrich.js",
+    "locations": "node src/buildLocations.js",
+    "geocode": "node src/geocodeLocations.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "csv-parse": "^5.6.0"
+  }
+}

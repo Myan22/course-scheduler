@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Scheduler</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-main">
+        <span class="brand">
+          <img class="brand-logo" src="favicon.svg" alt="" width="38" height="38" />
+          Course Scheduler
+        </span>
+        <nav class="page-nav">
+          <a class="page-link is-active" href="index.html" aria-current="page">Course Browser</a>
+          <a class="page-link" href="schedule.html">Schedule Builder</a>
+        </nav>
+      </div>
+      <div class="snapshot-bar">
+        <span class="snapshot-current">
+          Snapshot: <strong id="snapshot-name">None</strong>
+          <span class="snapshot-dirty" id="snapshot-dirty" hidden>unsaved changes</span>
+          <span class="info-tip" tabindex="0" role="img" aria-label="A snapshot stores your current filters and starred courses under a name. Snapshot saves the current state, Change switches to or creates another snapshot, and Export/Import move a snapshot as a file to back it up or use on another device." data-tip="Snapshots save your filters and starred courses under a name. Change switches snapshots, and Export/Import move one as a file (backup or another device).">i</span>
+        </span>
+        <div class="snapshot-actions">
+          <button type="button" id="snapshot-save">Snapshot</button>
+          <button type="button" id="snapshot-change">Change</button>
+          <button type="button" id="snapshot-export">Export</button>
+          <button type="button" id="snapshot-import">Import</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="filters" id="filters">
+      <div class="filter-group filter-search">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="Code or name, e.g. MATH or Calculus" />
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Level</span>
+        <label class="check"><input type="checkbox" id="level-1" value="1" /> 100</label>
+        <label class="check"><input type="checkbox" id="level-2" value="2" /> 200</label>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Has classes</span>
+        <label class="check"><input type="checkbox" id="has-fall" /> Fall 2026</label>
+        <label class="check"><input type="checkbox" id="has-spring" /> Spring 2027</label>
+      </div>
+
+      <div class="filter-group">
+        <label for="prereq">Prerequisites</label>
+        <select id="prereq">
+          <option value="all">All</option>
+          <option value="has">Has prerequisites</option>
+          <option value="none">No prerequisites</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Other</span>
+        <label class="check"><input type="checkbox" id="open-only" /> Open seats only</label>
+      </div>
+
+      <div class="filter-group filter-actions">
+        <button type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="faculty-panel" id="faculty-panel">
+      <div class="faculty-head">
+        <span class="filter-label">Faculty</span>
+        <div class="faculty-actions">
+          <button type="button" id="faculty-all">Select all</button>
+          <button type="button" id="faculty-none">Deselect all</button>
+        </div>
+      </div>
+      <div class="faculty-grid" id="faculty-list"></div>
+    </section>
+
+    <div class="status-bar">
+      <span id="count">Loading...</span>
+    </div>
+
+    <table class="course-table" id="course-table">
+      <thead>
+        <tr>
+          <th class="col-expand" aria-label="Expand"></th>
+          <th class="col-star sortable" data-sort="star">Star</th>
+          <th class="sortable" data-sort="code">Code</th>
+          <th class="sortable" data-sort="name">Name</th>
+          <th class="sortable" data-sort="faculty">Faculty</th>
+          <th class="col-num sortable" data-sort="level">Level</th>
+          <th class="col-num sortable" data-sort="units">Units</th>
+          <th class="col-center sortable" data-sort="fall">Fall 2026</th>
+          <th class="col-center sortable" data-sort="spring">Spring 2027</th>
+          <th class="col-center sortable" data-sort="classes">Classes</th>
+          <th class="col-num sortable" data-sort="seats">Open Seats</th>
+        </tr>
+      </thead>
+      <tbody id="course-body"></tbody>
+    </table>
+
+    <p class="empty-msg" id="empty-msg" hidden>No courses match the current filters.</p>
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-head">
+          <h2 class="modal-title" id="modal-title"></h2>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

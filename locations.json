@@ -1,0 +1,377 @@
+{
+  "source": "data/classlist.db (meetings.building)",
+  "generatedAt": "2026-06-07T06:04:33.794Z",
+  "count": 28,
+  "locations": [
+    {
+      "code": "115",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Clearihue Building",
+      "short_name": "CLE",
+      "address": "",
+      "latitude": 48.464401,
+      "longitude": -123.310378,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "116",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Elliott Building",
+      "short_name": "ELL",
+      "address": "",
+      "latitude": 48.462443,
+      "longitude": -123.309752,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "117",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Student Union Building",
+      "short_name": "SUB",
+      "address": "",
+      "latitude": 48.465091,
+      "longitude": -123.308058,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "118",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "McPherson Library / Mearns Centre for Learning",
+      "short_name": "LIB",
+      "address": "",
+      "latitude": 48.463437,
+      "longitude": -123.30931,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "122",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Cornett Building",
+      "short_name": "COR",
+      "address": "",
+      "latitude": 48.464173,
+      "longitude": -123.313504,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "123",
+      "campuses": [
+        "Main (Gordon Head)",
+        "Online"
+      ],
+      "name": "MacLaurin Building",
+      "short_name": "MAC",
+      "address": "",
+      "latitude": 48.462688,
+      "longitude": -123.314352,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "125",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Ian Stewart Complex",
+      "short_name": "ISC",
+      "address": "",
+      "latitude": 48.470138,
+      "longitude": -123.320142,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "128",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Centennial Stadium",
+      "short_name": "STA",
+      "address": "",
+      "latitude": 48.46749,
+      "longitude": -123.313984,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "140",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Cunningham Building",
+      "short_name": "CUN",
+      "address": "",
+      "latitude": 48.46181,
+      "longitude": -123.311346,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "142",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "McKinnon Building",
+      "short_name": "MCK",
+      "address": "",
+      "latitude": 48.466667,
+      "longitude": -123.310843,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": "Name corrected from 'Saunders Building': UVic Facilities (BuildingNumber 142 = MCK) and OpenStreetMap both identify Banner code 142 as the McKinnon Building. Saunders Building is code 141 (no Banner-scheduled classes)."
+    },
+    {
+      "code": "143",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Jamie Cassels Centre",
+      "short_name": "JCC",
+      "address": "",
+      "latitude": 48.46501,
+      "longitude": -123.311607,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "148",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Fraser Building",
+      "short_name": "FRA",
+      "address": "",
+      "latitude": 48.464985,
+      "longitude": -123.31646,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "149",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Phoenix Theatre",
+      "short_name": "PNX",
+      "address": "",
+      "latitude": 48.462632,
+      "longitude": -123.317184,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "155",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Petch Building",
+      "short_name": "PCH",
+      "address": "",
+      "latitude": 48.461734,
+      "longitude": -123.309892,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "159",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Fine Arts Building",
+      "short_name": "FIA",
+      "address": "",
+      "latitude": 48.461901,
+      "longitude": -123.316428,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "161",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Human and Social Development Building",
+      "short_name": "HSD",
+      "address": "",
+      "latitude": 48.46319,
+      "longitude": -123.314522,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "202",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Visual Arts Building",
+      "short_name": "VIA",
+      "address": "",
+      "latitude": 48.462138,
+      "longitude": -123.318061,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "214",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Engineering Lab Wing",
+      "short_name": "ELW",
+      "address": "",
+      "latitude": 48.461168,
+      "longitude": -123.310664,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "215",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "David Strong Building",
+      "short_name": "DSB",
+      "address": "",
+      "latitude": 48.464879,
+      "longitude": -123.3135,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "217",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Business and Economics Building",
+      "short_name": "BEC",
+      "address": "",
+      "latitude": 48.46526,
+      "longitude": -123.31306,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "219",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Hickman Building",
+      "short_name": "HHB",
+      "address": "",
+      "latitude": 48.463934,
+      "longitude": -123.314439,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "222",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Continuing Studies Building",
+      "short_name": "CST",
+      "address": "",
+      "latitude": 48.466274,
+      "longitude": -123.312553,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "233",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Engineering and Computer Science Building",
+      "short_name": "ECS",
+      "address": "",
+      "latitude": 48.46109,
+      "longitude": -123.311539,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "235",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Bob Wright Centre",
+      "short_name": "BWC",
+      "address": "",
+      "latitude": 48.462114,
+      "longitude": -123.308959,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "237",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "David Turpin Building",
+      "short_name": "DTB",
+      "address": "",
+      "latitude": 48.464622,
+      "longitude": -123.314664,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "238",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "First Peoples House",
+      "short_name": "FPH",
+      "address": "",
+      "latitude": 48.46399,
+      "longitude": -123.311687,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "254",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Sngequ House",
+      "short_name": "RSN",
+      "address": "",
+      "latitude": 48.463904,
+      "longitude": -123.306291,
+      "coords_source": "arcgis:UVic_Buildings_FM",
+      "notes": ""
+    },
+    {
+      "code": "FLD",
+      "campuses": [
+        "Main (Gordon Head)"
+      ],
+      "name": "Field",
+      "short_name": "",
+      "address": "",
+      "latitude": null,
+      "longitude": null,
+      "coords_source": "",
+      "notes": ""
+    }
+  ],
+  "geocodedAt": "2026-06-07T06:23:21.071Z",
+  "geocodeSources": {
+    "arcgis": "UVic_Buildings_FM (services2.arcgis.com/qRqOFxxnwUHOSocZ)",
+    "osm": "Overpass API (campus bbox, named buildings)"
+  }
+}

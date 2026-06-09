@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Scheduler</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-main">
+        <span class="brand">
+          <img class="brand-logo" src="favicon.svg" alt="" width="38" height="38" />
+          Course Scheduler
+        </span>
+        <nav class="page-nav">
+          <a class="page-link" href="index.html">Course Browser</a>
+          <a class="page-link is-active" href="schedule.html" aria-current="page">Schedule Builder</a>
+        </nav>
+      </div>
+      <div class="snapshot-bar">
+        <span class="snapshot-current">
+          Plan: <strong id="plan-name">None</strong>
+          <span class="snapshot-dirty" id="plan-dirty" hidden>unsaved changes</span>
+          <span class="info-tip" tabindex="0" role="img" aria-label="A plan stores this term layout under a name. Save keeps your changes, Change switches to or creates another plan, and Export/Import move a plan as a file to back it up or use on another device." data-tip="Plans save this layout under a name. Save keeps changes, Change switches plans, and Export/Import move a plan as a file (backup or another device).">i</span>
+        </span>
+        <div class="snapshot-actions">
+          <button type="button" id="plan-save">Save</button>
+          <button type="button" id="plan-change">Change</button>
+          <button type="button" id="plan-export">Export</button>
+          <button type="button" id="plan-import">Import</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="filters schedule-config" id="schedule-config">
+      <div class="filter-group">
+        <label for="classes-per-term">Classes per term</label>
+        <input type="number" id="classes-per-term" min="0" max="10" step="1" value="5" />
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Days</span>
+        <div class="day-toggles" id="day-toggles">
+          <label class="check"><input type="checkbox" id="day-monday" value="monday" checked /> Mon</label>
+          <label class="check"><input type="checkbox" id="day-tuesday" value="tuesday" checked /> Tue</label>
+          <label class="check"><input type="checkbox" id="day-wednesday" value="wednesday" checked /> Wed</label>
+          <label class="check"><input type="checkbox" id="day-thursday" value="thursday" checked /> Thu</label>
+          <label class="check"><input type="checkbox" id="day-friday" value="friday" checked /> Fri</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label for="min-gap">Min gap (min)<span class="info-tip" tabindex="0" role="img" aria-label="Minimum free time, in minutes, the scheduler will leave between two back-to-back classes. Use it to guarantee a break or buffer for travel." data-tip="Minimum free time (minutes) the scheduler leaves between back-to-back classes — a buffer for breaks or getting across campus.">i</span></label>
+        <input type="number" id="min-gap" step="5" value="0" />
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Other</span>
+        <label class="check"><input type="checkbox" id="open-only" /> Open seats only</label>
+      </div>
+
+      <div class="filter-group">
+        <label for="walking-speed">Walking speed (m/h)<span class="info-tip" tabindex="0" role="img" aria-label="How fast you walk, in metres per hour. An average person walks about 5000 m/h. This is used to estimate walking times between back-to-back classes in different buildings." data-tip="How fast you walk, in metres per hour. An average person walks ~5000 m/h. Used to estimate walking time between classes in different buildings.">i</span></label>
+        <input type="number" id="walking-speed" min="500" step="250" value="5000" />
+      </div>
+
+      <div class="filter-group filter-actions">
+        <button type="button" id="schedule-run" class="primary">Schedule it</button>
+        <span class="info-tip" tabindex="0" role="img" aria-label="Builds a conflict-free timetable from your starred courses, prioritising your highest-starred picks first and filling the remaining slots around them." data-tip="Builds a conflict-free timetable from your starred courses, fitting your highest-starred picks first.">i</span>
+      </div>
+    </section>
+
+    <section class="selected-panel" id="selected-panel">
+      <div class="selected-head">
+        <span class="filter-label">Selected courses</span>
+        <span class="selected-count" id="selected-count"></span>
+      </div>
+      <div class="selected-list" id="selected-list"></div>
+      <p class="empty-msg" id="selected-empty" hidden>
+        No starred courses yet. Star some courses in the
+        <a href="index.html">course browser</a> first.
+      </p>
+      <p class="empty-msg" id="plan-gate" hidden>
+        Load a course browser snapshot to begin.
+        <button type="button" id="plan-gate-seed">Load snapshot</button>
+      </p>
+    </section>
+
+    <div class="status-bar">
+      <span id="status">Loading...</span>
+      <label class="check travel-toggle">
+        <input type="checkbox" id="travel-check" /> Show travel times
+      </label>
+    </div>
+
+    <section class="agendas" id="agendas">
+      <div class="agenda" id="agenda-fall">
+        <div class="agenda-head">
+          <h2 class="agenda-title" id="title-fall">Fall 2026</h2>
+          <span class="agenda-meta" id="meta-fall"></span>
+        </div>
+        <div class="agenda-grid" id="grid-fall"></div>
+        <div class="agenda-tba" id="tba-fall" hidden></div>
+      </div>
+      <div class="agenda" id="agenda-spring">
+        <div class="agenda-head">
+          <h2 class="agenda-title" id="title-spring">Spring 2027</h2>
+          <span class="agenda-meta" id="meta-spring"></span>
+        </div>
+        <div class="agenda-grid" id="grid-spring"></div>
+        <div class="agenda-tba" id="tba-spring" hidden></div>
+      </div>
+    </section>
+
+    <section class="selection-sheet" id="selection-sheet">
+      <div class="selection-sheet-head">
+        <h2>Scheduling Selection Sheet</h2>
+        <button type="button" id="selection-sheet-copy">Copy</button>
+      </div>
+      <p class="selection-sheet-hint">
+        Plain-text list of the exact class picked for each course, grouped by term, so you can
+        register each one manually in your registration system. When a course offers several classes to choose from,
+        the single Section + CRN to select is shown.
+      </p>
+      <pre class="selection-sheet-body" id="selection-sheet-body">Press Schedule it to generate your selection sheet.</pre>
+    </section>
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-head">
+          <h2 class="modal-title" id="modal-title"></h2>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+
+    <script type="module" src="schedule.js"></script>
+  </body>
+</html>
